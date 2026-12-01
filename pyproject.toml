@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 [project.optional-dependencies]
 test = [
     "pytest>=9.2.0",
-    "approvaltests>=19.1.1",
+    "approvaltests>=21.1.0",
 ]
 
 [tool.pytest.ini_options]
